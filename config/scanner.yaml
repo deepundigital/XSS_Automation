@@ -1,0 +1,23 @@
+scanner:
+  name: XSS Automation
+  version: 0.1.0
+
+browser:
+  headless: true
+  timeout: 30000
+
+crawler:
+  max_depth: 3
+  max_pages: 100
+
+reports:
+  output_dir: reports/
+
+screenshots:
+  output_dir: screenshots/
+
+logging:
+  level: INFO
+
+database:
+  url: sqlite:///scanner.db
